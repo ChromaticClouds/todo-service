@@ -1,0 +1,8 @@
+com.puppetlabs.geppetto.module.dsl.Module.syntaxColorer.tokenStyles.default.color=202,211,245
+com.puppetlabs.geppetto.module.dsl.Module.syntaxColorer.tokenStyles.deprecatedKey.color=202,211,245
+com.puppetlabs.geppetto.module.dsl.Module.syntaxColorer.tokenStyles.keyword.color=198,160,246
+com.puppetlabs.geppetto.module.dsl.Module.syntaxColorer.tokenStyles.number.color=245,169,127
+com.puppetlabs.geppetto.module.dsl.Module.syntaxColorer.tokenStyles.punctuation.color=202,211,245
+com.puppetlabs.geppetto.module.dsl.Module.syntaxColorer.tokenStyles.string.color=166,218,149
+com.puppetlabs.geppetto.module.dsl.Module.syntaxColorer.tokenStyles.task.color=198,160,246
+eclipse.preferences.version=1

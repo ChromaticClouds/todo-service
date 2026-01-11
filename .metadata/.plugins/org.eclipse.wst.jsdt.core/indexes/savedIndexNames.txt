@@ -1,0 +1,7 @@
+INDEX VERSION 1.4+C:\Users\kddo3\Documents\todo-server\.metadata\.plugins\org.eclipse.wst.jsdt.core\indexes
+1720855208.index
+802126891.index
+2914033154.index
+4131324758.index
+1699087721.index
+677704510.index

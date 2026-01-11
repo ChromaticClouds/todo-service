@@ -1,0 +1,5 @@
+spring.application.name=todo-app
+
+spring.mongodb.uri=mongodb+srv://hyperfection:uiQWhdkuSirijqSc@cluster0.abgkmmy.mongodb.net/todo-api
+
+app.cors.allowed-origins=http://localhost:5173

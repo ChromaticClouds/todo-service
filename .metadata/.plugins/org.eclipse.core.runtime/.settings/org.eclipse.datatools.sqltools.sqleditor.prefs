@@ -1,0 +1,9 @@
+Double\ quoted\ string=0,0,0,0,0,166,218,149
+Identifier=0,0,0,0,0,138,173,244
+Keyword=0,0,0,0,0,198,160,246
+Multi-line\ comment=0,0,0,0,0,147,154,183
+Others=0,0,0,0,0,202,211,245
+Single\ quoted\ string=0,0,0,0,0,166,218,149
+Single-line\ comment=0,0,0,0,0,147,154,183
+Type=0,0,0,0,0,238,212,159
+eclipse.preferences.version=1

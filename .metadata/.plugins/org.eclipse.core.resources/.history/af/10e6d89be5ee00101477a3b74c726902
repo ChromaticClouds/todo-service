@@ -1,0 +1,3 @@
+spring.application.name=todo-app
+
+spring.mongodb.uri=mongodb+srv://hyperfection:uiQWhdkuSirijqSc@cluster0.abgkmmy.mongodb.net/todo-api

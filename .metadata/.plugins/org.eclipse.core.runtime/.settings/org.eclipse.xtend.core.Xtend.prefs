@@ -1,0 +1,14 @@
+AbstractTextEditor.Color.Background=36,39,58
+AbstractTextEditor.Color.Foreground=202,211,245
+eclipse.preferences.version=1
+org.eclipse.xtend.core.Xtend.syntaxColorer.tokenStyles.comment.color=147,154,183
+org.eclipse.xtend.core.Xtend.syntaxColorer.tokenStyles.default.color=202,211,245
+org.eclipse.xtend.core.Xtend.syntaxColorer.tokenStyles.keyword.color=198,160,246
+org.eclipse.xtend.core.Xtend.syntaxColorer.tokenStyles.number.color=245,169,127
+org.eclipse.xtend.core.Xtend.syntaxColorer.tokenStyles.punctuation.color=139,213,202
+org.eclipse.xtend.core.Xtend.syntaxColorer.tokenStyles.string.color=166,218,149
+org.eclipse.xtend.core.Xtend.syntaxColorer.tokenStyles.xbase.annotation.color=245,169,127
+org.eclipse.xtend.core.Xtend.syntaxColorer.tokenStyles.xbase.extension.method.invacation.color=138,173,244
+org.eclipse.xtend.core.Xtend.syntaxColorer.tokenStyles.xbase.field.color=139,213,202
+org.eclipse.xtend.core.Xtend.syntaxColorer.tokenStyles.xbase.static.field.color=139,213,202
+org.eclipse.xtend.core.Xtend.syntaxColorer.tokenStyles.xbase.static.method.invocation.color=138,173,244

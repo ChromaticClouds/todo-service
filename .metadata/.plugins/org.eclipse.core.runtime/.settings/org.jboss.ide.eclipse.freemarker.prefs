@@ -1,0 +1,9 @@
+color.comment=147,154,183
+color.directive=138,173,244
+color.interpolation=198,160,246
+color.oppositeRegion=60,64,83
+color.string=166,218,149
+color.text=202,211,245
+color.xmlComment=147,154,183
+color.xmlTag=202,211,245
+eclipse.preferences.version=1
