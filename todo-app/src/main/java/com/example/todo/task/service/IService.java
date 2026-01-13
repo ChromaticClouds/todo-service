@@ -1,4 +1,4 @@
-package com.example.todo.task.services;
+package com.example.todo.task.service;
 
 import java.util.List;
 

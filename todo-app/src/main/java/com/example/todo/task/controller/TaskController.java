@@ -1,4 +1,4 @@
-package com.example.todo.task.controllers;
+package com.example.todo.task.controller;
 
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
@@ -13,7 +13,7 @@ import java.util.List;
 import com.example.todo.global.response.ApiResponse;
 import com.example.todo.task.dto.CreateTaskRequest;
 import com.example.todo.task.dto.TaskResponse;
-import com.example.todo.task.services.TaskService;
+import com.example.todo.task.service.TaskService;
 
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
@@ -26,7 +26,6 @@ public class TaskController {
 
     @GetMapping
     public ResponseEntity<ApiResponse<List<TaskResponse>>> getTasks() {
-        System.out.println(">>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Request submitted >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>");
         List<TaskResponse> taskList = taskService.findAll();
 
         return ResponseEntity.status(HttpStatus.OK)
