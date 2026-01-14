@@ -1,4 +1,4 @@
-package com.example.user.repository;
+package com.example.todo.user.repository;
 
 public interface UserCustomRepository {
     boolean existsByUsername(String username);

@@ -1,4 +1,4 @@
-package com.example.user.repository;
+package com.example.todo.user.repository;
 
 public class UserCustomRepositoryImpl implements UserCustomRepository {
     @Override
