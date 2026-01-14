@@ -2,7 +2,7 @@ package com.example.todo.task.dto;
 
 import java.time.LocalDate;
 
-import com.example.todo.task.entities.Task;
+import com.example.todo.task.entity.Task;
 
 import lombok.AllArgsConstructor;
 import lombok.Getter;

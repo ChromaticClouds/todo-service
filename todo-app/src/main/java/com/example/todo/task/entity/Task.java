@@ -1,4 +1,4 @@
-package com.example.todo.task.entities;
+package com.example.todo.task.entity;
 
 import java.time.LocalDate;
 

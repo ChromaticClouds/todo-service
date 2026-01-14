@@ -1,4 +1,4 @@
-package com.example.todo.task.services;
+package com.example.todo.task.service;
 
 import java.util.List;
 
@@ -6,8 +6,8 @@ import org.springframework.stereotype.Service;
 
 import com.example.todo.task.dto.CreateTaskRequest;
 import com.example.todo.task.dto.TaskResponse;
-import com.example.todo.task.entities.Task;
-import com.example.todo.task.repositories.TaskRepository;
+import com.example.todo.task.entity.Task;
+import com.example.todo.task.repository.TaskRepository;
 
 import lombok.RequiredArgsConstructor;
 
