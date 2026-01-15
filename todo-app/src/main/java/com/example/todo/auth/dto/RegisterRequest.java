@@ -1,4 +1,4 @@
-package com.example.todo.user.dto;
+package com.example.todo.auth.dto;
 
 import jakarta.validation.constraints.Email;
 import jakarta.validation.constraints.NotBlank;
@@ -8,7 +8,7 @@ import lombok.NoArgsConstructor;
 
 @Getter
 @NoArgsConstructor
-public class CreateUserRequest {
+public class RegisterRequest {
 
     @NotBlank
     @Size(min = 3, max = 16)
